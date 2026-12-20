@@ -27,11 +27,11 @@ PatiBesin, evcil hayvan sahipleri için beslenme, sağlık ve günlük bakım bi
 | Sayfa | Neler bulabilirsin? |
 |---|---|
 | 🏠 [Ana Sayfa](https://patibesin.page.gd/index.html) | Rehberlere ve diğer sayfalara hızlı erişim |
-| 🥣 [Beslenme]((https://patibesin.page.gd/beslenme.html)) | Evcil hayvanların beslenmesine dair bilgiler |
-| 🩺 [Sağlık]((https://patibesin.page.gd/saglik.html)) | Hayvan sağlığıyla ilgili bilgilendirici içerikler |
-| 🧼 [Bakım]((https://patibesin.page.gd/bakim.html)) | Günlük bakım önerileri |
-| 🐾 [Dostunu Tanıt]((https://patibesin.page.gd/dostunu-tanit.html)) | Evcil hayvanını anlatabileceğin form |
-| ✉️ [İletişim]((https://patibesin.page.gd/iletisim.html)) | İletişim bilgileri |
+| 🥣 [Beslenme](https://patibesin.page.gd/beslenme.html) | Evcil hayvanların beslenmesine dair bilgiler |
+| 🩺 [Sağlık](https://patibesin.page.gd/saglik.html) | Hayvan sağlığıyla ilgili bilgilendirici içerikler |
+| 🧼 [Bakım](https://patibesin.page.gd/bakim.html) | Günlük bakım önerileri |
+| 🐾 [Dostunu Tanıt](https://patibesin.page.gd/dostunu-tanit.html) | Evcil hayvanını anlatabileceğin form |
+| ✉️ [İletişim](https://patibesin.page.gd/iletisim.html) | İletişim bilgileri |
 
 > [!NOTE]
 > Canlı demo Bulut355 hesabındaki GitHub Pages yayınıdır. Formu burada inceleyebilirsin. Gönderimleri işlemek için PHP sunucusu gerekir.
