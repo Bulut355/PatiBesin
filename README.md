@@ -1,52 +1,42 @@
-# 🐾 PatiBesin
+# PatiBesin
 
-**PatiBesin**, evcil hayvanların sağlığı ve beslenmesi hakkında bilgilendirici içerikler sunmak amacıyla hazırlanmış bir web projesidir.
+PatiBesin, evcil hayvanların beslenmesi, sağlığı ve bakımı hakkında bilgiler sunan bir web tasarımı projesidir.
 
-## 🎯 Projenin Amacı
+## Özellikler
 
-Hayvan sahiplerinin kedi ve köpeklerin beslenmesi, sağlığı ve bakımı hakkında bilgi edinmelerini sağlamak; hayvan dostlarımız için bilinçli bakım alışkanlıklarını desteklemek.
+Ana sayfa, beslenme, sağlık, bakım, dostunu tanıt ve iletişim sayfaları masaüstü ve mobile uyumludur.
 
-## 🛠️ Kullanılan Teknolojiler
+JavaScript tema geçişi, karakter sayacı ve form doğrulaması sağlar. Form POST ile islem.php üzerinden işlenir.
 
-- HTML5 – Web sayfalarının yapısı
-- CSS3 – Tasarım ve responsive düzen
-- JavaScript – Etkileşimli özellikler ve form doğrulama
-- PHP – İletişim formunun sunucu tarafında işlenmesi
+## Yerel çalıştırma
 
-## ✨ Özellikler
+Ön yüz için index.html tarayıcıda açılabilir. Form işlemi için PHP destekli bir sunucu gerekir.
 
-- Kedi ve köpekler için bilgilendirici içerikler
-- Koyu ve açık tema değiştirme
-- Kategori filtreleme
-- Canlı karakter sayacı
-- İletişim formu ve e-posta doğrulaması
-- PHP ile form verilerinin işlenmesi
-- Form gönderiminden sonra onay sayfası
+PHP kuruluysa proje klasöründe `php -S localhost:8000` çalıştırıp http://localhost:8000/ adresini açın.
 
-## 📁 Proje Dosya Yapısı
+PHP 8.6.1 ile yerel testte geçerli POST özeti ve kayıt, geçersiz POST için 422 yanıtı ve POST dışı istek yönlendirmesi doğrulandı. Test verileri proje kopyasında kullanıldı.
 
-- `index.html` – Ana sayfa
-- `bakim.html` – Bakım içerikleri
-- `beslenme.html` – Beslenme içerikleri
-- `saglik.html` – Sağlık içerikleri
-- `dostunu-tanit.html` – Dostunu tanıt sayfası
-- `iletisim.html` – İletişim formu
-- `style.css` – Tasarım dosyası
-- `script.js` – JavaScript işlemleri
-- `islem.php` – Form işlemleri
-- `img/` – Görseller
+## Ekran görüntüleri
 
-## 🚀 Yerel Ortamda Çalıştırma
+![Masaüstü görünümü](ekran-masaustu.png)
 
-1. XAMPP programını açın.
-2. Apache servisini başlatın.
-3. Proje klasörünü `htdocs` içerisine yerleştirin.
-4. Tarayıcıdan `http://localhost/PatiBesin/` adresini açın.
+![Mobil görünüm](ekran-mobil.png)
 
-## 🖼️ Proje Görseli
+## Bağlantılar
 
-![PatiBesin görseli](img/patibesin-hero.png)
+Canlı ön yüz (GitHub Pages): https://umitfkrl.github.io/PatiBesin/ — Bu statik yayında PHP form işlemi çalışmaz.
 
-## 👨‍💻 Geliştirici
+Önceden yayınlanmış sürüm: https://patibesin.page.gd/
+Bu klasördeki son değişiklikler henüz bu eski yayına aktarılmadı.
 
-PatiBesin, insanların daha rahat ve kolay bir şekilde evcil hayvanlarına bakmaları ve doğru bilgiler ile kötü anılar yaşamamaları için tasarlanmıştır.
+Figma wireframe: https://www.figma.com/design/WQbVlEQhopTHyQTLHRhBau/PatiBesin---Wireframe?node-id=9-2&t=8BzoQcYiKegfNRLq-1
+
+GitHub deposu: https://github.com/Umitfkrl/PatiBesin
+
+## Kaynaklar
+
+Google Fonts: DM Sans ve Manrope — https://fonts.google.com/
+
+Tasarım için Figma, site oluşturma sürecinde Gemini kullanıldı.
+
+Görseller img klasöründedir; görsel kaynak bilgileri tamamlanmalıdır.
