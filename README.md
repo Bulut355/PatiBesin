@@ -4,7 +4,7 @@
 
 **Minik dostların sağlıklı yaşam rehberi**
 
-[🌐 Canlı demo](https://umitfkrl.github.io/PatiBesin/) · [🎨 Figma taslağı](https://www.figma.com/design/WQbVlEQhopTHyQTLHRhBau/PatiBesin---Wireframe?node-id=9-2) · [📂 Bulut355/PatiBesin](https://github.com/Bulut355/PatiBesin)
+[🌐 Canlı demo](https://patibesin.page.gd) · [🎨 Figma taslağı](https://www.figma.com/design/WQbVlEQhopTHyQTLHRhBau/PatiBesin---Wireframe?node-id=9-2) · [📂 Bulut355/PatiBesin](https://github.com/Bulut355/PatiBesin)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
