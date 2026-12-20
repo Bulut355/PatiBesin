@@ -34,7 +34,7 @@ PatiBesin, evcil hayvan sahipleri için beslenme, sağlık ve günlük bakım bi
 | ✉️ [İletişim](https://Bulut355.github.io/PatiBesin/iletisim.html) | İletişim bilgileri |
 
 > [!NOTE]
-> Canlı demo Umitfkrl hesabındaki GitHub Pages yayınıdır. Formu burada inceleyebilirsin. Gönderimleri işlemek için PHP sunucusu gerekir.
+> Canlı demo Bulut355 hesabındaki GitHub Pages yayınıdır. Formu burada inceleyebilirsin. Gönderimleri işlemek için PHP sunucusu gerekir.
 
 ## 🛠️ Nasıl çalışıyor?
 
