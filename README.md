@@ -1,42 +1,83 @@
-# PatiBesin
+<div align="center">
 
-PatiBesin, evcil hayvanların beslenmesi, sağlığı ve bakımı hakkında bilgiler sunan bir web tasarımı projesidir.
+# 🐾 PatiBesin
 
-## Özellikler
+**Minik dostların sağlıklı yaşam rehberi**
 
-Ana sayfa, beslenme, sağlık, bakım, dostunu tanıt ve iletişim sayfaları masaüstü ve mobile uyumludur.
+[🌐 Canlı demo](https://umitfkrl.github.io/PatiBesin/) · [🎨 Figma taslağı](https://www.figma.com/design/WQbVlEQhopTHyQTLHRhBau/PatiBesin---Wireframe?node-id=9-2) · [📂 Bulut355/PatiBesin](https://github.com/Bulut355/PatiBesin)
 
-JavaScript tema geçişi, karakter sayacı ve form doğrulaması sağlar. Form POST ile islem.php üzerinden işlenir.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-252525?style=flat-square&logo=figma&logoColor=white)
 
-## Yerel çalıştırma
+</div>
 
-Ön yüz için index.html tarayıcıda açılabilir. Form işlemi için PHP destekli bir sunucu gerekir.
+PatiBesin, evcil hayvan sahipleri için beslenme, sağlık ve günlük bakım bilgilerini bir araya getirir. Rehberlere göz atabilir, açık ve koyu tema arasında geçiş yapabilir veya **Dostunu Tanıt** formunu keşfedebilirsin.
 
-PHP kuruluysa proje klasöründe `php -S localhost:8000` çalıştırıp http://localhost:8000/ adresini açın.
+## 📸 Ekran görüntüleri
 
-PHP 8.6.1 ile yerel testte geçerli POST özeti ve kayıt, geçersiz POST için 422 yanıtı ve POST dışı istek yönlendirmesi doğrulandı. Test verileri proje kopyasında kullanıldı.
+| 🖥️ Masaüstü | 📱 Mobil |
+|:---:|:---:|
+| [<img src="ekran-masaustu.png" width="620" alt="PatiBesin ana sayfasının masaüstü görünümü">](ekran-masaustu.png) | [<img src="ekran-mobil.png" width="170" alt="PatiBesin ana sayfasının telefon görünümü">](ekran-mobil.png) |
 
-## Ekran görüntüleri
+## 🧭 Siteyi keşfet
 
-![Masaüstü görünümü](ekran-masaustu.png)
+| Sayfa | Neler bulabilirsin? |
+|---|---|
+| 🏠 [Ana Sayfa](https://umitfkrl.github.io/PatiBesin/) | Rehberlere ve diğer sayfalara hızlı erişim |
+| 🥣 [Beslenme](https://umitfkrl.github.io/PatiBesin/beslenme.html) | Evcil hayvanların beslenmesine dair bilgiler |
+| 🩺 [Sağlık](https://umitfkrl.github.io/PatiBesin/saglik.html) | Hayvan sağlığıyla ilgili bilgilendirici içerikler |
+| 🧼 [Bakım](https://umitfkrl.github.io/PatiBesin/bakim.html) | Günlük bakım önerileri |
+| 🐾 [Dostunu Tanıt](https://umitfkrl.github.io/PatiBesin/dostunu-tanit.html) | Evcil hayvanını anlatabileceğin form |
+| ✉️ [İletişim](https://umitfkrl.github.io/PatiBesin/iletisim.html) | İletişim bilgileri |
 
-![Mobil görünüm](ekran-mobil.png)
+> [!NOTE]
+> Canlı demo Umitfkrl hesabındaki GitHub Pages yayınıdır. Formu burada inceleyebilirsin. Gönderimleri işlemek için PHP sunucusu gerekir.
 
-## Bağlantılar
+## 🛠️ Nasıl çalışıyor?
 
-Canlı ön yüz (GitHub Pages): https://umitfkrl.github.io/PatiBesin/ — Bu statik yayında PHP form işlemi çalışmaz.
+- **HTML ve CSS** ile hazırlanan altı sayfa hem telefona hem masaüstüne uyum sağlar.
+- **JavaScript** tema geçişini yönetir, yazarken karakterleri sayar ve form alanlarını kontrol eder.
+- **PHP** tarafında [islem.php](islem.php), formdan gelen `POST` isteklerini işler ve geçerli kayıtları dosyaya yazar.
 
-Önceden yayınlanmış sürüm: https://patibesin.page.gd/
-Bu klasördeki son değişiklikler henüz bu eski yayına aktarılmadı.
+## 🚀 Bilgisayarında çalıştır
 
-Figma wireframe: https://www.figma.com/design/WQbVlEQhopTHyQTLHRhBau/PatiBesin---Wireframe?node-id=9-2&t=8BzoQcYiKegfNRLq-1
+Yalnızca sayfaları incelemek için `index.html` dosyasını tarayıcıda açabilirsin. Formu da denemek için Git ve PHP kurulu bir bilgisayarda şu komutları çalıştır.
 
-GitHub deposu: https://github.com/Umitfkrl/PatiBesin
+```bash
+git clone https://github.com/Bulut355/PatiBesin.git
+cd PatiBesin
+php -S localhost:8000
+```
 
-## Kaynaklar
+Tarayıcıda [localhost:8000](http://localhost:8000/) adresini aç. Formu örnek verilerle dene ve kayıt dosyasını herkese açık depoya yükleme.
 
-Google Fonts: DM Sans ve Manrope — https://fonts.google.com/
+<details>
+<summary>🧪 PHP 8.6.1 ile yapılan yerel testler</summary>
 
-Tasarım için Figma, site oluşturma sürecinde Gemini kullanıldı.
+Projenin bir kopyasında örnek verilerle şu sonuçlar doğrulandı.
 
-Görseller img klasöründedir; görsel kaynak bilgileri tamamlanmalıdır.
+| İstek | Sonuç |
+|---|---|
+| Geçerli POST | Özet gösterildi ve kayıt oluşturuldu. |
+| Geçersiz POST | Sunucu HTTP 422 yanıtı verdi. |
+| POST dışındaki istekler | Kullanıcı yönlendirildi. |
+
+</details>
+
+## 🎨 Tasarım ve kaynaklar
+
+- Arayüz taslağı Figma ile hazırlandı. Geliştirme sürecinde Gemini’dan destek alındı.
+- [Google Fonts](https://fonts.google.com/) üzerinden DM Sans ve Manrope yazı tipleri kullanıldı.
+- [Görsellerin](img/) kaynak bilgileri henüz tamamlanmadı.
+- [Önceki yayında](https://patibesin.page.gd/) son değişiklikler yer almıyor.
+
+---
+
+<div align="center">
+
+🐾 <strong><a href="https://github.com/Bulut355">Bulut355</a> · <a href="https://github.com/Umitfkrl">Umitfkrl</a></strong>
+
+</div>
