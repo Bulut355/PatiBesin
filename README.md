@@ -26,12 +26,12 @@ PatiBesin, evcil hayvan sahipleri için beslenme, sağlık ve günlük bakım bi
 
 | Sayfa | Neler bulabilirsin? |
 |---|---|
-| 🏠 [Ana Sayfa](https://umitfkrl.github.io/PatiBesin/) | Rehberlere ve diğer sayfalara hızlı erişim |
-| 🥣 [Beslenme](https://umitfkrl.github.io/PatiBesin/beslenme.html) | Evcil hayvanların beslenmesine dair bilgiler |
-| 🩺 [Sağlık](https://umitfkrl.github.io/PatiBesin/saglik.html) | Hayvan sağlığıyla ilgili bilgilendirici içerikler |
-| 🧼 [Bakım](https://umitfkrl.github.io/PatiBesin/bakim.html) | Günlük bakım önerileri |
-| 🐾 [Dostunu Tanıt](https://umitfkrl.github.io/PatiBesin/dostunu-tanit.html) | Evcil hayvanını anlatabileceğin form |
-| ✉️ [İletişim](https://umitfkrl.github.io/PatiBesin/iletisim.html) | İletişim bilgileri |
+| 🏠 [Ana Sayfa](https://Bulut355.github.io/PatiBesin/) | Rehberlere ve diğer sayfalara hızlı erişim |
+| 🥣 [Beslenme](https://Bulut355.github.io/PatiBesin/beslenme.html) | Evcil hayvanların beslenmesine dair bilgiler |
+| 🩺 [Sağlık](https://Bulut355.github.io/PatiBesin/saglik.html) | Hayvan sağlığıyla ilgili bilgilendirici içerikler |
+| 🧼 [Bakım](https://Bulut355.github.io/PatiBesin/bakim.html) | Günlük bakım önerileri |
+| 🐾 [Dostunu Tanıt](https://Bulut355.github.io/PatiBesin/dostunu-tanit.html) | Evcil hayvanını anlatabileceğin form |
+| ✉️ [İletişim](https://Bulut355.github.io/PatiBesin/iletisim.html) | İletişim bilgileri |
 
 > [!NOTE]
 > Canlı demo Umitfkrl hesabındaki GitHub Pages yayınıdır. Formu burada inceleyebilirsin. Gönderimleri işlemek için PHP sunucusu gerekir.
