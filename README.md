@@ -26,7 +26,7 @@ PatiBesin, evcil hayvan sahipleri için beslenme, sağlık ve günlük bakım bi
 
 | Sayfa | Neler bulabilirsin? |
 |---|---|
-| 🏠 [Ana Sayfa](https://Bulut355.github.io/PatiBesin/) | Rehberlere ve diğer sayfalara hızlı erişim |
+| 🏠 [Ana Sayfa](https://patibesin.page.gd/index.html) | Rehberlere ve diğer sayfalara hızlı erişim |
 | 🥣 [Beslenme](https://Bulut355.github.io/PatiBesin/beslenme.html) | Evcil hayvanların beslenmesine dair bilgiler |
 | 🩺 [Sağlık](https://Bulut355.github.io/PatiBesin/saglik.html) | Hayvan sağlığıyla ilgili bilgilendirici içerikler |
 | 🧼 [Bakım](https://Bulut355.github.io/PatiBesin/bakim.html) | Günlük bakım önerileri |
